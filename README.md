@@ -53,6 +53,71 @@ Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na mode
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+# 🚀 Portfólio de Projetos & Soluções
+
+Uma coleção de projetos desenvolvidos abrangendo arquitetura de software, engenharia de dados, inteligência artificial, mídia digital, esportes e ferramentas corporativas.
+
 ---
+
+## 🏗️ Arquitetura de Software & Engenharia de Código
+
+* **GERADOR DE PROJETO LIMPO**
+  Plataforma inteligente para criar estruturas profissionais de software baseadas em **Clean Architecture**, **SOLID** e **TDD**, já configuradas com autenticação, banco intercambiável, documentação técnica e exportação em ZIP.
+* **GraphQL Clean Microservices**
+  Arquitetura robusta de microsserviços em **C#** utilizando Clean Architecture, GraphQL, Entity Framework, TDD e testes automatizados com Bogus.
+* **Microservicos com Swagger**
+  Estrutura base de microsserviços documentada e pronta para testes via **Swagger/OpenAPI**.
+
+---
+
+## 🔄 ETL, Dados & Inteligência Artificial
+
+* **IntegraETL**
+  Integrador de dados corporativos (ETL) com suporte a Excel, TXT/CSV, SQL, XML, JSON e APIs REST, permitindo transformações configuráveis, agendamento CRON e exportação de scripts PowerShell (`.ps1`).
+* **Árvore de Decisão**
+  Sistema analítico baseado no algoritmo **ID3** que recebe arquivos CSV/Excel, gera visualizações em grafo/texto, simula predições e exporta relatórios detalhados em Excel, PowerPoint e PDF.
+
+---
+
+## 🎵 Músicas, Vídeos & Entretenimento
+
+* **MIDI Studio**
+  Player MIDI profissional baseado na web com mixagem de instrumentos, visualização de piano em tempo real e controles avançados de reprodução.
+* **Google Music Drive**
+  Streaming pessoal de áudio integrado ao Google Drive com interface estilo Spotify, banco de dados JSON, filtros avançados e geração de capas por IA.
+* **Google TV Drive**
+  Sistema de programação de canais de TV com grade contínua (EPG), sincronização automática com a API do YouTube e armazenamento via JSON no Google Drive.
+* **Google Books Drive** ([`juniorbragaas/PDFGoogle`](https://github.com/juniorbragaas/PDFGoogle))
+  Biblioteca digital e leitor de arquivos PDF sincronizado diretamente com o Google Drive.
+
+---
+
+## ⚽ Esportes & Jogos
+
+* **AGENDA ESPORTES**
+  Sistema completo para gerar tabelas, chaves eliminatórias, campeonatos de pontos corridos e copas de futebol, com classificação automática e controle de resultados.
+* **AUXILIAR TÉCNICO**
+  Prancheta tática esportiva responsiva (com modo tablet e campo interativo) para posicionamento de jogadores, gestão de banco de reservas e salvamento de jogadas.
+* **BRINQUE COM JOGOS**
+  Portal de Jogos criados por mim
+
+---
+
+## 🏢 Comercial, Corporativo & Utilidades
+
+* **Crachá Drive**
+  Sistema completo para gestão de empresas e pessoas, emissão de crachás (horizontais e verticais) com QR Code de validação e relatórios de presença em PDF.
+* **MANUTENÇÃO DE DOCS E IMAGENS**
+  Ferramenta para edição de documentos com remoção automática de fundo de assinaturas, posicionamento livre em PDF/DOCX e exportação fiel.
+* **Google Wallet Docs**
+  Carteira digital para armazenar e organizar documentos pessoais (frente e verso) em imagem ou PDF diretamente no Google Drive.
+* **Criador de Provas**
+  Gerador automatizado de avaliações de múltipla escolha (A a E) e gabaritos comentados com referência exata de página a partir de materiais de estudo.
+* **portalcardapiosonline** 
+  Plataforma comercial voltada para criação e exibição de cardápios digitais para estabelecimentos.
+* **VOTACAO**
+  Sistema web para criação, gerenciamento e apuração de enquetes e votações.
+* **conexao-com-a-fama** 
+  Aplicação web voltada para entretenimento, mídia ou interação social.
 
 
