@@ -88,7 +88,7 @@ Observação: A maioria dos projetos não são publicos caso tenha interesse em 
   Streaming pessoal de áudio integrado ao Google Drive com interface estilo Spotify, banco de dados JSON, filtros avançados e geração de capas por IA.
 * **Google TV Drive**
   Sistema de programação de canais de TV com grade contínua (EPG), sincronização automática com a API do YouTube e armazenamento via JSON no Google Drive.
-* **Google Books Drive** ([`juniorbragaas/PDFGoogle`](https://github.com/juniorbragaas/PDFGoogle))
+* **Google Books Drive**
   Biblioteca digital e leitor de arquivos PDF sincronizado diretamente com o Google Drive.
 
 ---
