@@ -56,6 +56,7 @@ Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na mode
 # 🚀 Portfólio de Projetos & Soluções
 
 Uma coleção de projetos desenvolvidos abrangendo arquitetura de software, engenharia de dados, inteligência artificial, mídia digital, esportes e ferramentas corporativas.
+Observação: A maioria dos projetos não são publicos caso tenha interesse em conhecer entre em contato comigo.
 
 ---
 
