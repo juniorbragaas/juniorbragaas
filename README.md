@@ -30,6 +30,4 @@ Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na mode
 
 ---
 
-### 📊 Estatísticas no GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=juniorbragaas&show_icons=true&theme=radical)
