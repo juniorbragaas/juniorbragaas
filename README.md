@@ -5,7 +5,7 @@ Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na mode
 - 🔭 **Experiência recente:** Consultor de Sistemas Sênior na Upd8, atuando com ecossistema .NET, soluções corporativas em nuvem e integração de Inteligência Artificial.
 - 🎓 **Formação:** Bacharel em Sistemas de Informação (PUC Minas) e Pós-graduando em Engenharia de IA.
 - 🌱 **Foco atual:** Engenharia de Inteligência Artificial aplicada ao desenvolvimento de software, microsserviços e arquiteturas escaláveis.
-- 💬 **Pode me perguntar sobre:** .NET, C#, ASP.NET Core, APIs REST, Arquitetura de Software, Cloud (AWS/Azure) e desenvolvimento Full Stack.
+- 💬 **Pode me perguntar sobre:** .NET, C#, ASP.NET Core, APIs REST, Arquitetura de Software,Inteligencia Artificial, Cloud (AWS/Azure) e desenvolvimento Full Stack.
 - 📫 **Como falar comigo:** [juniorbragaas@gmail.com](mailto:juniorbragaas@gmail.com) ou [LinkedIn](https://www.linkedin.com/in/juniorbragaas)
 
 ---
