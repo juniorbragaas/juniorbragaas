@@ -53,6 +53,13 @@ Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na mode
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+### 🎨 Design Gráfico e Modelagem 3D
+
+[![CorelDRAW](https://img.shields.io/badge/CorelDRAW-47A141?style=for-the-badge&logo=coreldraw&logoColor=white)](https://www.coreldraw.com/)
+[![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html)
+[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
+[![3D Studio Max](https://img.shields.io/badge/3D_Studio_Max-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)](https://www.autodesk.com/products/3ds-max/)
+
 # 🚀 Portfólio de Projetos & Soluções
 
 Uma coleção de projetos desenvolvidos abrangendo arquitetura de software, engenharia de dados, inteligência artificial, mídia digital, esportes e ferramentas corporativas.
