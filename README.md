@@ -12,7 +12,7 @@ Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na mode
 
 ### 🛠️ Tecnologias e Ferramentas
 
-### 📋 Gestão de Projetos & Metodologias Ágeis
+**Gestão de Projetos & Metodologias Ágeis**
 ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
 ![Kanban](https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge&logo=trello&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
