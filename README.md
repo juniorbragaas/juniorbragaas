@@ -1,9 +1,11 @@
 ### Olá! Eu sou o Valdelei Junior Braga 👋
 
-Sou **Analista Desenvolvedor Full Stack Sênior** com ampla experiência na modernização de aplicações corporativas, arquitetura de software (**Clean Architecture**, **DDD**, **SOLID**) e metodologias ágeis (**Scrum/Kanban**).
+Sou **Desenvolvedor Full Stack Sênior**, com vasta experiência no desenvolvimento de aplicações de ponta a ponta, arquitetura de software e gestão de dados em bancos **SQL e NoSQL**.
+Atualmente, foco meu trabalho em **desenvolvimento, arquitetura e engenharia de software integrados a ferramentas de Inteligência Artificial**, buscando otimizar processos, acelerar entregas e construir soluções mais inteligentes e escaláveis.
+Acredito no aprendizado contínuo e estou sempre estudando e ampliando meus conhecimentos em engenharia de IA, boas práticas de arquitetura e novas tecnologias do ecossistema.
 
 - 🔭 **Experiência recente:** Consultor de Sistemas Sênior na Upd8, atuando com ecossistema .NET, soluções corporativas em nuvem e integração de Inteligência Artificial.
-- 🎓 **Formação:** Pós-graduando em Engenharia de IA(UNI-BH) Bacharel em Sistemas de Informação (PUC Minas).
+- 🎓 **Formação:** Pós-graduando em Engenharia de IA(UNI-BH) e formação Bacharel em Sistemas de Informação (PUC Minas).
 - 🌱 **Foco atual:** Engenharia de Inteligência Artificial aplicada ao desenvolvimento de software, microsserviços e arquiteturas escaláveis.
 - 💬 **Pode me perguntar sobre:** .NET, C#, ASP.NET Core, APIs REST, Arquitetura de Software,Inteligencia Artificial, Cloud (AWS/Azure) e desenvolvimento Full Stack.
 - 📫 **Como falar comigo:** [juniorbragaas@gmail.com](mailto:juniorbragaas@gmail.com) ou [LinkedIn](https://www.linkedin.com/in/juniorbragaas)
